@@ -67,3 +67,7 @@ python scripts/selftest.py
 只翻译四类：地址对象/组、服务对象/组、NAT、控制策略。接口、路由、域绑定、管理员、SNMP、VPN 等不自动翻译，报告里列为“未纳入”。
 
 不迁移密码/密钥/证书；不默认下发设备。
+
+## License
+
+MIT © taknife
