@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 本地输出与设备基线（可能含内网配置，禁止提交）
+out/
+abt-translate-out/
+device-baseline/
+device-verification.md
+*.log
+
+# 分发包（本地保留，不入库）
+*.zip
+
+# 编辑器/系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
